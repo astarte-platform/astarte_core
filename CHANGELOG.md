@@ -25,6 +25,12 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 - Add required flag for mappings of object aggregated interfaces
 
+## [1.3.8] - 2026-12-16
+
+## [1.3.7] - 2026-12-09
+
+## [1.3.6] - 2026-10-28
+
 ## [1.3.5] - 2026-10-05
 
 ## [1.3.4] - 2026-09-17
